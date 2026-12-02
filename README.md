@@ -1,2 +1,2 @@
 <h1>Number to Word Converter </h1>
-<p>Converting an input number into the word version of it. </p>
+<p>This Java program is a Number to Words Converter with a simple graphical user interface (GUI) built using Java Swing. It allows users to enter a number and convert it into its word representation. The program includes Convert and Clear buttons, input validation, and supports negative numbers and large values using BigInteger. (click src then Main to see the code) </p>
