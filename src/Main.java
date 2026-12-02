@@ -18,6 +18,7 @@ public class Main extends JFrame{
         JPanel panel = new JPanel();
         panel.setLayout(new GridLayout(5, 1, 10, 10));
         panel.setBorder(BorderFactory.createEmptyBorder(20, 20, 20, 20));
+        panel.setBackground(Color.GRAY);
 
         // Title
         JLabel titleLabel = new JLabel(
